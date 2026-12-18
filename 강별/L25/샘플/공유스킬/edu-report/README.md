@@ -1,0 +1,3 @@
+1. 이 폴더(edu-report)를 받는 사람 컴퓨터의 Aside 스킬 폴더인 `C:\Users\<사용자>\.aside\u\0\skills\user\` 아래에 그대로 넣습니다(안에 SKILL.md가 있어야 합니다).
+2. 먼저 `hwpx-form-read`와 `hwpx-typeset` 스킬 폴더(각각 `scripts` 폴더 포함)를 같은 `skills\user\` 아래에 같은 방법으로 넣습니다. edu-report가 양식 서식 읽기와 hwpx 조판에 이 두 스킬을 부르고, 파이썬이 있어야 합니다.
+3. Aside를 다시 열어 "교육 운영 결과를 리포트할 때"라고 요청하면 edu-report가 쓰이며, 작업 폴더에 회사 헌장, 회사 보고서 양식(hwpx), 사업 자료(과업지시서 요약, 진척·출결·만족도 요약)를 먼저 준비해 둡니다.

@@ -1,0 +1,464 @@
+{
+ "source": "C:/Users/<사용자>\\Documents\\1인교육회사\\회사\\양식\\결과보고서양식.hwpx",
+ "page": {
+  "width_mm": 210.0,
+  "height_mm": 297.0,
+  "margin_mm": {
+   "left": 20.0,
+   "right": 20.0,
+   "top": 20.0,
+   "bottom": 20.0,
+   "header": 0.0,
+   "footer": 8.0
+  }
+ },
+ "styles": [
+  {
+   "id": 0,
+   "name": "바탕글",
+   "used": 20,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 1,
+   "name": "본문",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 5.3,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 2,
+   "name": "개요 1",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 3.5,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 3,
+   "name": "개요 2",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 7.1,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 4,
+   "name": "개요 3",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 10.6,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 5,
+   "name": "개요 4",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 14.1,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 6,
+   "name": "개요 5",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 17.6,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 7,
+   "name": "개요 6",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 21.2,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 8,
+   "name": "개요 7",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 24.7,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 9,
+   "name": "개요 8",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": null,
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 10,
+   "name": "개요 9",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": null,
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 11,
+   "name": "개요 10",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": null,
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 13,
+   "name": "머리말",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "150%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 14,
+   "name": "각주",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": -4.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 15,
+   "name": "미주",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": -4.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 16,
+   "name": "메모",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 17,
+   "name": "차례 제목",
+   "used": 0,
+   "char": {
+    "size_pt": 16.0,
+    "bold": false,
+    "color": "#2E74B5",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 12.0,
+    "after_pt": 3.0
+   }
+  },
+  {
+   "id": 18,
+   "name": "차례 1",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 7.0
+   }
+  },
+  {
+   "id": 19,
+   "name": "차례 2",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 3.9,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 7.0
+   }
+  },
+  {
+   "id": 20,
+   "name": "차례 3",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 7.8,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 7.0
+   }
+  },
+  {
+   "id": 21,
+   "name": "캡션",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "150%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 8.0
+   }
+  }
+ ],
+ "guide": [
+  "용지는 A4, 위·아래 여백은 20mm, 왼쪽·오른쪽 여백은 25mm로 한다.",
+  "글꼴은 맑은 고딕을 쓴다. 본문 글자 크기는 11pt, 줄간격은 160%로 한다.",
+  "장 제목은 15pt 굵게, 절 제목은 12pt 굵게, 표 안의 글자는 10pt로 한다.",
+  "목차는 Ⅰ. 사업 개요, Ⅱ. 추진 경과, Ⅲ. 교육 실적, Ⅳ. 성과 지표 달성, Ⅴ. 만족도, Ⅵ. 개선 과제 순서로 쓴다.",
+  "분류기호는 Ⅰ. → 1. → 1) → 가. 순서로 쓴다.",
+  "숫자는 원자료와 같아야 하며, 표 바로 아래에 자료 출처를 적는다.",
+  "본문은 10쪽 이내로 쓰고, 쪽 번호는 아래 가운데에 쓴다.",
+  "수강생은 인원으로만 쓰고, 이름·연락처처럼 개인을 알아볼 수 있는 정보는 쓰지 않는다.",
+  "자료가 없어 채우지 못한 곳은 [보완필요]로 남긴다."
+ ],
+ "typeset": {
+  "page": "210x297",
+  "pagenum": true,
+  "limit_pages": 10,
+  "sizes": {
+   "normal": "11",
+   "h1": "15b",
+   "h2": "12b",
+   "cell": "10",
+   "cellb": "10b"
+  },
+  "line_spacing": 160,
+  "margin": [
+   25.0,
+   25.0,
+   20.0,
+   20.0
+  ],
+  "font": "맑은 고딕",
+  "numbering": "Ⅰ. → 1. → 1) → 가.",
+  "rules": [
+   "쪽 번호: 하단 중앙",
+   "표 바로 아래에 자료 출처",
+   "숫자는 원자료와 같게",
+   "수강생 이름·연락처 쓰지 않음(인원으로만)",
+   "자료 없는 곳은 [보완필요]"
+  ]
+ },
+ "typeset_overridden_by_guide": {
+  "margin(좌·우)": "20 → 25mm",
+  "본문 글자": "10 → 11pt",
+  "줄간격": "null → 160%",
+  "글꼴": "함초롬바탕 → 맑은 고딕",
+  "장 제목": "(없음) → 15pt 굵게",
+  "절 제목": "(없음) → 12pt 굵게",
+  "표 글자": "(없음) → 10pt"
+ }
+}

@@ -1,0 +1,459 @@
+{
+ "source": "C:/Users/<사용자>\\AppData\\Local\\Packages\\atyourside.asidesandbox.loopback.24b8a96746fe345a.0\\AC\\Temp\\수료증양식_copy.hwpx",
+ "page": {
+  "width_mm": 210.0,
+  "height_mm": 297.0,
+  "margin_mm": {
+   "left": 25.0,
+   "right": 25.0,
+   "top": 25.0,
+   "bottom": 25.0,
+   "header": 0.0,
+   "footer": 8.0
+  }
+ },
+ "styles": [
+  {
+   "id": 0,
+   "name": "바탕글",
+   "used": 20,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 1,
+   "name": "본문",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 5.3,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 2,
+   "name": "개요 1",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 3.5,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 3,
+   "name": "개요 2",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 7.1,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 4,
+   "name": "개요 3",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 10.6,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 5,
+   "name": "개요 4",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 14.1,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 6,
+   "name": "개요 5",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 17.6,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 7,
+   "name": "개요 6",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 21.2,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 8,
+   "name": "개요 7",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 24.7,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 9,
+   "name": "개요 8",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": null,
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 10,
+   "name": "개요 9",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": null,
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 11,
+   "name": "개요 10",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": null,
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 13,
+   "name": "머리말",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "150%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 14,
+   "name": "각주",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": -4.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 15,
+   "name": "미주",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": -4.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 16,
+   "name": "메모",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 17,
+   "name": "차례 제목",
+   "used": 0,
+   "char": {
+    "size_pt": 16.0,
+    "bold": false,
+    "color": "#2E74B5",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 12.0,
+    "after_pt": 3.0
+   }
+  },
+  {
+   "id": 18,
+   "name": "차례 1",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 7.0
+   }
+  },
+  {
+   "id": 19,
+   "name": "차례 2",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 3.9,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 7.0
+   }
+  },
+  {
+   "id": 20,
+   "name": "차례 3",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 7.8,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 7.0
+   }
+  },
+  {
+   "id": 21,
+   "name": "캡션",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "150%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 8.0
+   }
+  }
+ ],
+ "guide": [
+  "용지는 A4 세로, 위·아래·왼쪽·오른쪽 여백은 25mm로 한다.",
+  "글꼴은 맑은 고딕을 쓴다. 본문 글자 크기는 14pt, 줄간격은 180%로 한다.",
+  "한 사람에 한 쪽만 쓰고, 쪽 번호는 넣지 않는다."
+ ],
+ "typeset": {
+  "page": "210x297",
+  "pagenum": true,
+  "limit_pages": null,
+  "sizes": {
+   "normal": "10"
+  },
+  "line_spacing": null,
+  "margin": [
+   20.0,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "numbering": null,
+  "rules": [
+   "쪽 번호: 지침 확인"
+  ]
+ },
+ "override_by_guideline": {
+  "여백": "25mm (프로필 20mm)",
+  "글꼴": "맑은 고딕 (프로필 함초롬바탕)",
+  "본문 글자 크기": "14pt (프로필 10pt)",
+  "줄간격": "180% (프로필 160%)",
+  "쪽 번호": "넣지 않음 (프로필 있음)",
+  "제목": "28pt 굵게 가운데",
+  "수료증 번호": "10pt 왼쪽 위",
+  "쪽 구성": "한 사람 한 쪽"
+ },
+ "certificate": {
+  "font": "맑은 고딕",
+  "body_pt": 14,
+  "line_spacing": 180,
+  "title_pt": 28,
+  "number_pt": 10,
+  "pagenum": false,
+  "per_page": 1
+ }
+}

@@ -1,0 +1,480 @@
+{
+ "source": "C:/Users/<사용자>\\Documents\\1인교육회사\\회사\\양식\\교재양식.hwpx",
+ "page": {
+  "width_mm": 210.0,
+  "height_mm": 297.0,
+  "margin_mm": {
+   "left": 20.0,
+   "right": 20.0,
+   "top": 20.0,
+   "bottom": 20.0,
+   "header": 0.0,
+   "footer": 8.0
+  }
+ },
+ "styles": [
+  {
+   "id": 0,
+   "name": "바탕글",
+   "used": 25,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 1,
+   "name": "본문",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 5.3,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 2,
+   "name": "개요 1",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 3.5,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 3,
+   "name": "개요 2",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 7.1,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 4,
+   "name": "개요 3",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 10.6,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 5,
+   "name": "개요 4",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 14.1,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 6,
+   "name": "개요 5",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 17.6,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 7,
+   "name": "개요 6",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 21.2,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 8,
+   "name": "개요 7",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 24.7,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 9,
+   "name": "개요 8",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": null,
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 10,
+   "name": "개요 9",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": null,
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 11,
+   "name": "개요 10",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": null,
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 13,
+   "name": "머리말",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "150%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 14,
+   "name": "각주",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": -4.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 15,
+   "name": "미주",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": -4.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 16,
+   "name": "메모",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 17,
+   "name": "차례 제목",
+   "used": 0,
+   "char": {
+    "size_pt": 16.0,
+    "bold": false,
+    "color": "#2E74B5",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 12.0,
+    "after_pt": 3.0
+   }
+  },
+  {
+   "id": 18,
+   "name": "차례 1",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 7.0
+   }
+  },
+  {
+   "id": 19,
+   "name": "차례 2",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 3.9,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 7.0
+   }
+  },
+  {
+   "id": 20,
+   "name": "차례 3",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 7.8,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 7.0
+   }
+  },
+  {
+   "id": 21,
+   "name": "캡션",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "150%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 8.0
+   }
+  }
+ ],
+ "guide": [
+  "용지는 A4, 위·아래·왼쪽·오른쪽 여백은 20mm로 한다.",
+  "글꼴은 맑은 고딕을 쓴다. 본문 글자 크기는 11pt, 줄간격은 160%로 한다.",
+  "차시 제목은 16pt 굵게, 절 제목은 13pt 굵게, 표 안의 글자는 10pt로 한다.",
+  "차시마다 첫머리에 「이 차시를 마치면」 학습목표 상자를 두고, 끝에 「실습」과 「확인 문제」를 둔다.",
+  "분류기호는 1. → 1) → 가. 순서로 쓴다.",
+  "쪽 번호는 아래 가운데에 쓴다.",
+  "문장은 존댓말(~합니다)로 쓰고, 한 문장에 한 가지만 쓴다.",
+  "프로그램 화면 그림을 넣을 자리에는 [그림: 설명]을 적는다."
+ ],
+ "typeset": {
+  "page": "210x297",
+  "pagenum": true,
+  "limit_pages": null,
+  "sizes": {
+   "normal": "11",
+   "bold": "11b",
+   "small": "11",
+   "h1": "16b",
+   "h2": "13b",
+   "h3": "11b",
+   "h4": "11b",
+   "cell": "10",
+   "cellb": "10b"
+  },
+  "line_spacing": 160,
+  "margin": [
+   20.0,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "numbering": [
+   "1.",
+   "1)",
+   "가."
+  ],
+  "rules": [
+   "쪽 번호: 하단 중앙",
+   "문장은 존댓말(~합니다), 한 문장에 한 가지",
+   "차시마다 첫머리에 「이 차시를 마치면」 상자, 끝에 「실습」·「확인 문제」",
+   "프로그램 화면 자리는 [그림: 설명]"
+  ],
+  "font": "맑은 고딕"
+ },
+ "extracted_typeset": {
+  "page": "210x297",
+  "pagenum": true,
+  "limit_pages": null,
+  "sizes": {
+   "normal": "10"
+  },
+  "line_spacing": null,
+  "margin": [
+   20.0,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "numbering": null,
+  "rules": [
+   "쪽 번호: 하단 중앙"
+  ]
+ }
+}
